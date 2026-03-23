@@ -1,0 +1,8 @@
+# Files to exclude from pub package
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
